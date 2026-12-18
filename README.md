@@ -14,7 +14,9 @@ Fold keeps your project history across conversations. You can review a proposed 
 
 Open a folder and select a small text file containing `before`. Type `replace "before" with "after"`. Review the edit. Apply it, open **Changes** and undo it. You can try this offline.
 
-In **Settings**, choose a model, check your account and select the context you want to share. For ChatGPT or Claude Code, install the provider's own client and use its sign-in flow. Access and usage depend on your own plan. A request can send relevant project text to the provider. Keep secrets out of test projects. You can pin folders, edit project goals and choose a different login.
+For a conversation, type a message and choose **Sign in**. In 0.26, Fold can download the official client for the provider you select if it’s missing. Sign in with that provider, check the account and send when ready. Each provider controls access and usage. Relevant project text can go to the provider. Keep secrets out of test projects.
+
+Close Fold normally with chat saving on. Open it again with the same account to return to your saved chat and project. Your draft stays unsent. If the file changed while you were away, review it again before sending.
 
 ## Updates and feedback
 
