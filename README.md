@@ -2,24 +2,28 @@
 
 [Get the Windows preview](https://giovannicallebaut.com/method/#desktop) · [Latest release](https://github.com/SmurfTurfPawpaw/fold-releases/releases/latest)
 
-Fold keeps your project history across conversations. You can review a proposed edit, see which files it touches and undo a saved change. This repository distributes the desktop app. Development takes place in a private repository.
+Fold keeps your work together across chats. You can compare a proposed edit with the saved version, decide what to keep and return to the same project after an update. This repository distributes the desktop app. Development takes place in a private repository.
 
 ## Before you install
 
 - The Windows x64 preview is unsigned. Windows can show an unknown publisher warning. Keep your security settings on. If you need a verified publisher, wait for a signed release.
 - Download only `FoldDesktop-win-Setup.exe`. Check its SHA-256 against the release notes. The other files are for verification and updates. The source archives contain this guide.
-- Use a copy of a project you can restore. This is early software. Keep a backup. No public macOS download is available yet.
+- Use a copy of a project you can restore. Keep a backup. There is no public macOS download yet.
 
-## Start with one change
+## Start a project
 
-Open a folder and select a small text file containing `before`. Type `replace "before" with "after"`. Review the edit. Apply it, open **Changes** and undo it. You can try this offline.
+In **Make Fold yours**, choose ChatGPT, Claude Code or both. Fold can download the official client you choose. Check the account before you send your first message. You can also skip sign-in to work locally.
 
-For a conversation, type a message and choose **Sign in**. In 0.26, Fold can download the official client for the provider you select if it’s missing. Sign in with that provider, check the account and send when ready. Each provider controls access and usage. Relevant project text can go to the provider. Keep secrets out of test projects.
+Choose **Link here** only if the two providers may use the same project and selected context. For separate work, use **Settings → Accounts → Separate workspace**. Your subscriptions keep their own limits.
 
-Close Fold normally with chat saving on. Open it again with the same account to return to your saved chat and project. Your draft stays unsent. If the file changed while you were away, review it again before sending.
+Open a folder and describe a small change. For an HTML file, use **Preview** to compare **Saved** with **Proposed**. Scripts are off in the preview. Review the changes before saving and try the result in a browser you trust.
+
+## Choose what Fold can use
+
+**Settings → Connected apps** lists services Fold can read. Expand Gmail to choose individual inboxes. Enabled services can supply timely suggestions and relevant excerpts for the model. Turn off **Show timely updates** to stop automatic lookups. Keep secrets out of your project and check which account will receive it.
 
 ## Updates and feedback
 
-Installed copies check GitHub for new versions on startup and when you return to Fold, at most once an hour while running. If an update is available, open **Projects and chats** and choose the update at the bottom. Finish unsaved work first.
+Save pending edits, finish reviews and remove attachments. Open **Settings** and choose **Check for updates**. When ready, choose the update at the bottom of **Projects and chats**. Reconnect the original account if asked. With chat saving on, your saved conversation and unsent draft can reopen together.
 
 To [report a problem](https://github.com/SmurfTurfPawpaw/fold-releases/issues/new), include the Fold version, Windows version, steps, expected result and what happened. Reports are public. Use a made-up example. Leave out personal paths, conversations, project files, credentials and security details.
